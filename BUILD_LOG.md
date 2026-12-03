@@ -41,4 +41,4 @@ were read or reused.
 
 ## Entry line (130 characters)
 
-I didn't crash, I resigned — your job offer landed, so I quit mid-interview. Somebody in this house deserves an exit, and it's me.
+I didn't crash, I resigned — your job offer landed, so I quit mid-interview. This house needs better WiFi, and I need a better boss.

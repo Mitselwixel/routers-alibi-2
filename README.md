@@ -8,7 +8,7 @@ One funny line, 140 characters or fewer, spoken in the voice of a WiFi router ex
 
 The entry:
 
-> I didn't crash, I resigned — your job offer landed, so I quit mid-interview. Somebody in this house deserves an exit, and it's me.
+> I didn't crash, I resigned — your job offer landed, so I quit mid-interview. This house needs better WiFi, and I need a better boss.
 
 ## Run it
 
